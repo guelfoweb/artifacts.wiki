@@ -4,7 +4,7 @@ From [Understanding Different Distance Measures](https://www.linkedin.com/pulse/
 
 **Euclidean distance** is a suitable measure for assessing similarity or dissimilarity between points in a continuous space. It works effectively with numeric data points that have equal importance across dimensions. This distance measure is commonly utilized in clustering algorithms such as K-means.
 
-In our case, we have the following json dataset called [patterns](https://github.com/guelfoweb/artifacts/blob/main/data/patterns.json) which contains information about **27 APK files**: `permission`, `application` and `intent`.
+In our case, we have the following json dataset called [patterns](https://github.com/guelfoweb/artifacts/blob/main/data/patterns.json) which contains information about **27 APK samples**: `permission`, `application` and `intent`.
 
 ### Dataset example
 
